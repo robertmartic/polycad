@@ -1,32 +1,32 @@
 {
   "Format": 1,
-  "Version": "0.9.12",
-  "BuildProvenance": "9fe2be3bb4f5410a8e4b6f297656d818",
+  "Version": "0.9.13",
+  "BuildProvenance": "90596de25e0c4d6ab4d1cdb86f7a7f46",
   "Assets": [
     {
-      "Name": "PolyCAD-0.9.12-setup.exe",
-      "Bytes": 33322282,
-      "Sha256": "7597cfa723d338fdc8cf0fd6a9303b57cbb9bc56fbe0067ca5e455da02891f4f"
+      "Name": "PolyCAD-0.9.13-setup.exe",
+      "Bytes": 33437863,
+      "Sha256": "d297a3be675dfc4e6c1b15e35193be3454c05e4677fb422c70136be275954429"
     },
     {
-      "Name": "PolyCAD-0.9.12-maintenance.exe",
+      "Name": "PolyCAD-0.9.13-maintenance.exe",
       "Bytes": 327741,
-      "Sha256": "9829512beac418c7b444b31bad9c4e819a055be21ddb2dc261a65112e4a60f6d"
+      "Sha256": "f0f99b5a14a0d910a2dee1adb775d19c1a0272afab470752f80cac6f32f70a72"
     },
     {
-      "Name": "PolyCAD-0.9.12-win-x64.zip",
-      "Bytes": 34037806,
-      "Sha256": "be9ccac1c2d0c19e9d6c70997f79916f3b1e014af01119499e03b992f920fb0f"
+      "Name": "PolyCAD-0.9.13-win-x64.zip",
+      "Bytes": 34159731,
+      "Sha256": "de178e57cb596895501afbe34e6692e7919234ce7ed04e9acae77c43c129eb3e"
     },
     {
-      "Name": "PolyCAD-0.9.12-manifest.json",
+      "Name": "PolyCAD-0.9.13-manifest.json",
       "Bytes": 7972,
-      "Sha256": "a02979d491ba4a3e83952310b068c1dac0f8c4246f1322aaf0884fa2be1315b2"
+      "Sha256": "8bc5bf9266a1173d5dd957105bbbde2a8a82a7ddcecd1ed7657c6ee72cf64fbc"
     },
     {
-      "Name": "PolyCAD-0.7.2-to-0.9.12-delta.zip",
-      "Bytes": 34028866,
-      "Sha256": "a396381683df5e20bc02739e1c91c37c1bb46a7b59372a790469dff4fe985f23"
+      "Name": "PolyCAD-0.7.2-to-0.9.13-delta.zip",
+      "Bytes": 34150793,
+      "Sha256": "5b1bfe6304c8f1481a24d5599e67cffd610046188fbdede2e865964bb8aa9aae"
     }
   ]
 }

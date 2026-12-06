@@ -1,4 +1,16 @@
-# PolyCAD 0.9.12
+# PolyCAD 0.9.13
+
+PolyCAD 0.9.13 improves 3D viewport performance and everyday Sketch/Pattern workflows.
+
+- Cached GPU rendering, antialiased edges and CPU fallback.
+- Clearer Sketch selection, prominent Finish Sketch, live Fillet/Chamfer preview and a simple radius editor.
+- Easier edge/feature picking and corrected rectangular/circular feature Patterns which preserve subsequent Cuts.
+- Hidden consumed Sketches, clearer previews and improved numeric keyboard interaction.
+
+[Windows x64 installer](https://downloads.polystudio.tools/polycad/0.9.13/PolyCAD-0.9.13-setup.exe) · [Portable ZIP](https://downloads.polystudio.tools/polycad/0.9.13/PolyCAD-0.9.13-win-x64.zip) · [0.9.13 guide](PolyCAD-0.9.13-guide.md)
+
+Existing users can use the in-app updater. Save your work first. New feature-pattern files retaining a later target body require 0.9.13 or newer. Imported or ambiguous feature surfaces may require an explicit Browser/candidate choice. All current tools remain free.
+### PolyCAD 0.9.12
 
 Standalone Windows x64 mechanical CAD with precise solids, model-aware sketches, linked assemblies and engineering drawings. Free and local, with no .NET runtime requirement.
 
